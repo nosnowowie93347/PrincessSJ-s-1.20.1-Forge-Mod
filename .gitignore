@@ -20,7 +20,7 @@ gradle-app.setting
 *.iml
 *.ipr
 *.iws
-.run/
+/run/
 .project
 .classpath
 .settings/
