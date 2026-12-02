@@ -1,9 +1,10 @@
-// 1.20.1	2026-11-18T15:15:23.1778907	Item Models: myfirstmod
+// 1.20.1	2026-12-01T21:19:23.2927685	Item Models: myfirstmod
 40e3c6079f12180bc8996fdc3ec6c9e9fd22fcd7 assets/myfirstmod/models/item/corn.json
 fdee9153308693c86007ab26f4bfef22cb37fbda assets/myfirstmod/models/item/corn_seeds.json
 8a041a805de4d45ddaec8e0a07bf1a124f126609 assets/myfirstmod/models/item/metal_detector.json
 4661744af1378ec26c45b13f9ec7f8f37677ffe8 assets/myfirstmod/models/item/pine_cone.json
 f17d3d8d88ca00e9187da4fa54378190528c142a assets/myfirstmod/models/item/raw_sapphire.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/myfirstmod/models/item/rhino_spawn_egg.json
 9d327cf111ab733398cec31e6ae88da4f93b89d2 assets/myfirstmod/models/item/sapphire.json
 4249042b02339a9359db3199df17cd5fb02cadb1 assets/myfirstmod/models/item/sapphire_axe.json
 b2324e61bd04381d690532479a0e3aa4608c3fe4 assets/myfirstmod/models/item/sapphire_boots.json

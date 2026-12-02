@@ -1,12 +1,14 @@
 package net.princesssj.myfirstmod.item;
 
 import net.minecraft.world.item.*;
+import net.minecraftforge.common.ForgeSpawnEggItem;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.princesssj.myfirstmod.MyFirstMod;
 import net.princesssj.myfirstmod.block.ModBlocks;
+import net.princesssj.myfirstmod.entity.ModEntities;
 import net.princesssj.myfirstmod.item.custom.MetalDetectorItem;
 import net.princesssj.myfirstmod.item.custom.ModArmorItem;
 
@@ -48,6 +50,9 @@ public class ModItems {
             () -> new ArmorItem(ModArmorMaterials.SAPPHIRE, ArmorItem.Type.LEGGINGS, new Item.Properties()));
     public static final RegistryObject<Item> SAPPHIRE_BOOTS = ITEMS.register("sapphire_boots",
             () -> new ArmorItem(ModArmorMaterials.SAPPHIRE, ArmorItem.Type.BOOTS, new Item.Properties()));
+
+    public static final RegistryObject<Item> RHINO_SPANW_EGG = ITEMS.register("rhino_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.RHINO, 0x7e9680, 0xc5d1c5, new Item.Properties()));
 
 
     public static void register(IEventBus eventBus) {

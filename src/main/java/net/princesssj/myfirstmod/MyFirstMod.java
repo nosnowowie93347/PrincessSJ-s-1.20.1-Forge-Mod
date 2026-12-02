@@ -1,6 +1,9 @@
 package net.princesssj.myfirstmod;
 
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.princesssj.myfirstmod.block.ModBlocks;
+import net.princesssj.myfirstmod.entity.ModEntities;
+import net.princesssj.myfirstmod.entity.client.RhinoRenderer;
 import net.princesssj.myfirstmod.item.ModCreativeModTabs;
 import net.princesssj.myfirstmod.item.ModItems;
 import com.mojang.logging.LogUtils;
@@ -31,6 +34,7 @@ public class MyFirstMod {
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         modEventBus.addListener(this::commonSetup);
+        ModEntities.register(modEventBus);
         ModSounds.register(modEventBus);
         ModTerrablender.registerBiomes();
 
@@ -62,7 +66,7 @@ public class MyFirstMod {
     public static class ClientModEvents {
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
-
+            EntityRenderers.register(ModEntities.RHINO.get(), RhinoRenderer::new);
         }
     }
 }
